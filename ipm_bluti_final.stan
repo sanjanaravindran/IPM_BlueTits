@@ -1,4 +1,8 @@
 // Integrated population model for blue tits
+//BUGS code for IPM on hoopoes from book "Bayesian Population Analysis using WinBUGS - A Hierarchical Perspective" (2012) by Marc Kéry and Michael Schaub 
+//The BUGS code was translated to Stan by Hiroki Itô and is available at https://github.com/stan-dev/example-models/tree/master/BPA) .
+//Hiroki Itô's Stan model code only fit year as a random effect for all demographic parameters and the modified code below adds site and site-by-year random effects, also estimating spatial synchrony in demographic rates (ICCs).
+
 functions {
   real real_poisson_lpdf(real n, real lambda) {
     real lp;
