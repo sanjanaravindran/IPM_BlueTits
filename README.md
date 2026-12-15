@@ -1,0 +1,1 @@
+A Bayesian integrated population model (IPM) for a nest-box population of blue tits (Cyanistes caeruleus) monitored at several sites. It estimates demographic rates, population size and growth rates at each site, and how synchronous the year-to-year variation in demographic rates is across sites (spatial synchrony).
